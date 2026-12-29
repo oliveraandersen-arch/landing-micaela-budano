@@ -544,7 +544,7 @@ p { margin: 0; }
 .project-card h3 { font-size: clamp(1.25rem,2vw,1.7rem); font-weight: 400; }
 .card-location { color: var(--tinta-suave); font-size: .92rem; margin: 5px 0 0; }
 .home-page #trayectoria { border-top: 1px solid #dedbd6; margin-top: 60px; padding-top: 64px; }
-.profile-photo { width: 170px; height: 170px; object-fit: cover; object-position: 50% 27%; border-radius: 50%; margin-top: 28px; }
+.profile-photo { width: 170px; height: 170px; object-fit: cover; object-position: 50% 50%; border-radius: 50%; margin-top: 28px; }
 .home-page .split-intro .block-note { margin-top: 22px; }
 .home-page .contact { border-top: 1px solid #dedbd6; margin-top: 60px; padding-top: 64px; }
 .home-page .contact-links { margin-top: 15px; }
@@ -554,7 +554,7 @@ p { margin: 0; }
 .project-page .gallery-ppm figure:first-child { grid-column: auto; }
 @media (min-width: 760px) {
   .home-page .hero { grid-template-columns: minmax(0, 38fr) minmax(0, 62fr); }
-  .home-page .hero-copy { padding-left: clamp(0px,1vw,15px); }
+  .home-page .hero-copy { padding-left: 0; }
   .project-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
   .project-page .gallery-ppm { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .project-page .gallery-ppm figure:last-child { grid-column: 1 / -1; max-width: 950px; margin-inline: auto; }
@@ -582,4 +582,9 @@ html { scroll-padding-top: 76px; }
   -webkit-mask-composite: source-in;
   mask-image: linear-gradient(to right,transparent,#000 5%,#000 95%,transparent), linear-gradient(to bottom,transparent,#000 7%,#000 93%,transparent);
   mask-composite: intersect;
+}
+
+/* Portada: mayor protagonismo de la imagen y alineación con la grilla de proyectos. */
+@media (min-width: 1050px) {
+  .home-page .hero { grid-template-columns: minmax(0, 33fr) minmax(0, 67fr); gap: clamp(24px, 2.1vw, 36px); }
 }

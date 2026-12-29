@@ -12,7 +12,7 @@ window.SITIO = {
     "rol": "Arquitectura · Interiorismo · Paisajismo",
     "bajada": "Diseño y desarrollo de espacios que integran sensibilidad estética, funcionalidad y resolución técnica.",
     "foto": "assets/img/ft/portada.jpg",
-    "pie": "Proyecto vivienda unifamiliar FT – El Terrón"
+    "pie": null
   },
   "proyectos": [
 {
@@ -380,12 +380,16 @@ window.SITIO = {
   interes: "",
 
   "perfil": {
-    "bio": "Soy arquitecta graduada en la Universidad Nacional de Córdoba, con experiencia en el desarrollo integral de proyectos de arquitectura, interiorismo, paisajismo y visualización 3D. Mi enfoque combina la sensibilidad por el diseño con la resolución funcional y técnica de los proyectos, desde su conceptualización hasta la documentación ejecutiva.",
-    "bio2": "Mi trayectoria en distintos estudios y en el desarrollo de proyectos propios me ha permitido consolidar habilidades de gestión, autonomía, coordinación y trabajo colaborativo. Me interesa integrarme a equipos de diseño y aportar mi experiencia en una colaboración estable, preferentemente de jornada parcial o remota.",
+    "bio": [
+      "Soy arquitecta graduada en la Universidad Nacional de Córdoba, con experiencia en el desarrollo integral de proyectos de arquitectura, interiorismo, paisajismo y visualización 3D.",
+      "Mi enfoque combina la sensibilidad por el diseño con la resolución funcional y técnica de los proyectos, desde su conceptualización hasta la documentación ejecutiva.",
+      "A lo largo de mi experiencia profesional en distintos estudios y, principalmente, en el desarrollo de proyectos propios, he consolidado habilidades de gestión, autonomía, coordinación y trabajo colaborativo.",
+      "Actualmente busco integrarme a un equipo de diseño donde pueda aportar mi experiencia, intercambiar conocimientos y continuar creciendo profesionalmente, preferentemente en una modalidad de trabajo remoto o de jornada parcial."
+    ],
     "foto": "assets/img/equipo/micaela.jpg",
     "trayectoria": [
       {
-        "cargo": "Co-fundadora y arquitecta proyectista",
+        "cargo": "Arquitecta proyectista y cofundadora",
         "lugar": "is.ARCH · Estudio de arquitectura integral",
           "link": "https://www.instagram.com/is.arch.arq/",
         "periodo": "2023 – Actualidad"
@@ -416,8 +420,7 @@ window.SITIO = {
       "Formación pedagógica para adscriptos y ayudantes alumnos · UNC · 2015",
       "Curso de diseño de mobiliario y carpintería · CAMMEC · 2018"
     ],
-    "software": "AutoCAD · SketchUp · Lumion · D5 Render · Photoshop",
-    "estudio": "Co-fundadora de is.ARCH junto a la Arq. María Emilia De la Fuente y el Arq. Francisco Tamantini Z."
+    "software": "AutoCAD · SketchUp · Lumion · D5 Render · Photoshop"
   },
   "contacto": {
     "titulo": "Contacto",

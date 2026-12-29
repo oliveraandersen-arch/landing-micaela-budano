@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node
 import vm from "node:vm";
 
 const BASE = "https://micabudano.pages.dev";
-const V = "v=10";
+const V = "v=11";
 const ctx = { window: {} };
 vm.runInNewContext(readFileSync("js/projects.js", "utf8"), ctx);
 const S = ctx.window.SITIO;
@@ -129,7 +129,7 @@ function indexPage() {
     </div>
     <figure class="hero-media">
       <a href="proyectos/ft.html"><img src="${esc(h.foto)}" alt="Visualización 3D de la terraza de la vivienda unifamiliar FT, en El Terrón" width="1672" height="941" fetchpriority="high"></a>
-      <figcaption>${esc(h.pie)}</figcaption>
+      ${h.pie ? `<figcaption>${esc(h.pie)}</figcaption>` : ""}
     </figure>
   </section>
 
@@ -145,9 +145,7 @@ function indexPage() {
     <div class="split-intro">
       <h2 id="t-trayectoria" class="h-display">Sobre mí</h2>
       <img class="profile-photo" src="${esc(perfil.foto)}" alt="Micaela Budano, arquitecta" loading="lazy">
-      <p class="lede">${esc(perfil.bio)}</p>
-      <p class="lede">${esc(perfil.bio2)}</p>
-      <p class="block-note">${esc(perfil.estudio)}</p>
+      ${perfil.bio.map(parrafo => `<p class="lede">${esc(parrafo)}</p>`).join("\n      ")}
     </div>
     <div class="perfil-detalle">
       <h3 class="h-small">Experiencia</h3>
