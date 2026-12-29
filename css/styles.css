@@ -7,7 +7,9 @@
    ========================================================== */
 
 :root {
-  --arena: #efe8df;
+  --papel: #f9f8f8;
+  --textura-papel: url("../assets/img/textura-papel.png");
+  --arena: var(--papel);
   --arena-2: #e7ddd1;
   --piedra: #d6c9b9;
   --lino: #f7f3ee;
@@ -29,7 +31,9 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
 body {
   margin: 0;
-  background: var(--arena);
+  background-color: var(--papel);
+  background-image: var(--textura-papel);
+  background-repeat: repeat;
   color: var(--tinta);
   font-family: var(--texto);
   font-size: 1.0625rem;
@@ -61,7 +65,8 @@ p { margin: 0; }
   transition: background-color .5s var(--ease), padding .5s var(--ease), box-shadow .5s var(--ease);
 }
 .site-header.is-scrolled {
-  background: rgba(239, 232, 223, .92);
+  background-color: var(--papel);
+  background-image: var(--textura-papel);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   padding-top: 14px; padding-bottom: 14px;
@@ -511,8 +516,8 @@ p { margin: 0; }
 
 
 /* Portfolio personal · portada y proyectos seleccionados */
-.home-page { background: #fff; --arena: #fff; --piedra: #dedbd6; --max: 1440px; }
-.home-page .site-header.is-scrolled { background: rgba(255,255,255,.96); }
+.home-page { --piedra: #dedbd6; --max: 1440px; }
+
 .site-nav .nav-cv { border: 1px solid currentColor; padding: 7px 15px; border-radius: 99px; background: none; }
 .site-nav .nav-cv:hover { background: var(--tinta); color: white; }
 .home-page .hero { min-height: auto; padding: 135px var(--gutter) 82px; align-items: center; gap: clamp(24px,3vw,54px); grid-template-columns: 1fr; }
@@ -522,7 +527,7 @@ p { margin: 0; }
 .home-page .hero-rol { margin: 22px 0 0; font-family: var(--display); font-size: clamp(.68rem,1.1vw,.87rem); letter-spacing: .16em; line-height: 1.7; }
 .home-page .hero-bajada { font-family: var(--display); font-weight: 300; font-size: 1.15rem; line-height: 1.6; margin: 20px 0 28px; max-width: 34ch; }
 .home-page .hero-media { overflow: visible; }
-.home-page .hero-media img { width: 100%; height: auto; aspect-ratio: 1672/941; object-fit: contain; transform: none; background: white; margin: 0; }
+.home-page .hero-media img { width: 100%; height: auto; aspect-ratio: 1672/941; object-fit: contain; transform: none; background: transparent; margin: 0; }
 .home-page .hero-media figcaption { text-align: right; margin-top: 8px; color: var(--tinta-suave); font-family: var(--display); font-size: .83rem; }
 .home-page .selected-projects { padding-top: 30px; }
 .selected-projects .block-head { margin-bottom: 32px; gap: 20px; }
@@ -570,3 +575,11 @@ p { margin: 0; }
   .project-grid { grid-template-columns: 1fr; }
 }
 html { scroll-padding-top: 76px; }
+
+/* Papel casi blanco, con grano mate y transición de la portada sin marco rectangular. */
+.home-page .hero-media img {
+  -webkit-mask-image: linear-gradient(to right,transparent,#000 5%,#000 95%,transparent), linear-gradient(to bottom,transparent,#000 7%,#000 93%,transparent);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right,transparent,#000 5%,#000 95%,transparent), linear-gradient(to bottom,transparent,#000 7%,#000 93%,transparent);
+  mask-composite: intersect;
+}

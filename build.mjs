@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node
 import vm from "node:vm";
 
 const BASE = "https://micabudano.pages.dev";
-const V = "v=9";
+const V = "v=10";
 const ctx = { window: {} };
 vm.runInNewContext(readFileSync("js/projects.js", "utf8"), ctx);
 const S = ctx.window.SITIO;
