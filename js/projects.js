@@ -16,6 +16,60 @@ window.SITIO = {
   },
   "proyectos": [
 {
+  "id": "corbe",
+  "categorias": [
+    "Visualización 3D",
+    "Paisajismo",
+    "Interiorismo"
+  ],
+  "titulo": "Edificio Corbe – EDISUR",
+  "subtitulo": "Visualización 3D de un conjunto residencial, sus espacios exteriores e interiores",
+  "tipo": "Visualización 3D · Paisajismo",
+  "anio": 2026,
+  "publicado": true,
+  "thumb": "assets/img/corbe/portada.webp",
+  "thumbAlt": "Vista aérea del Edificio Corbe y su entorno residencial, con jardines y vegetación perimetral",
+  "resumen": "En este housing para Grupo Edisur, centré mi trabajo en la visualización 3D, complementada con el diseño del paisaje y su posterior desarrollo en planos técnicos.",
+  "descripcion": [
+    "El enfoque estuvo puesto en dar protagonismo a la vegetación y reforzar la privacidad del conjunto respecto del exterior.",
+    "Para la visualización de la tipología residencial, trabajé el interiorismo en función del perfil de usuario al que apuntaba la desarrolladora, buscando alinear la propuesta espacial con su estrategia comercial."
+  ],
+  "galeriaEtiqueta": "Visualización 3D del conjunto residencial",
+  "galeria": [
+    {
+      "src": "assets/img/corbe/aerea-02.webp",
+      "alt": "Perspectiva aérea del conjunto y el acceso vehicular entre jardines"
+    },
+    {
+      "src": "assets/img/corbe/fachada.webp",
+      "alt": "Vista de la fachada desde la calle, con arbolado y vegetación perimetral"
+    },
+    {
+      "src": "assets/img/corbe/piscina.webp",
+      "alt": "Visualización de la piscina y el solárium del conjunto residencial"
+    },
+    {
+      "src": "assets/img/corbe/jardin.webp",
+      "alt": "Vista de los jardines comunes, canteros y fogonero al pie del edificio"
+    },
+    {
+      "src": "assets/img/corbe/estar-comedor.webp",
+      "alt": "Visualización interior del estar y comedor de la tipología residencial"
+    },
+    {
+      "src": "assets/img/corbe/cocina.webp",
+      "alt": "Visualización de la cocina con mobiliario en madera y tonos neutros"
+    },
+    {
+      "src": "assets/img/corbe/dormitorio.webp",
+      "alt": "Visualización del dormitorio con mobiliario, iluminación y escritorio"
+    }
+  ],
+  "antesDespues": null,
+  "planos": []
+},
+
+{
   "id": "ppm",
   "categorias": [
     "Paisajismo",

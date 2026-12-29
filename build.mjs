@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node
 import vm from "node:vm";
 
 const BASE = "https://micabudano.pages.dev";
-const V = "v=11";
+const V = "v=12";
 const ctx = { window: {} };
 vm.runInNewContext(readFileSync("js/projects.js", "utf8"), ctx);
 const S = ctx.window.SITIO;
@@ -93,7 +93,7 @@ function indexPage() {
       </li>`).join("");
   const formacion = perfil.formacion.map((f) => `<li>${esc(f)}</li>`).join("");
   const queHago = S.queHago.map((q) => `<li>${esc(q)}</li>`).join("");
-  const orden = ["cj","ppm","ft","scm","fm","cb","aj","rie"];
+  const orden = ["cj","ppm","ft","corbe","scm","fm","cb","aj","rie"];
   const seleccion = [...pub].sort((a,b) => (orden.indexOf(a.id) === -1 ? 99 : orden.indexOf(a.id)) - (orden.indexOf(b.id) === -1 ? 99 : orden.indexOf(b.id)));
   const categorias = ["Interiorismo","Paisajismo","Arquitectura","Visualización 3D"].filter(cat => pub.some(p => (p.categorias || []).includes(cat)));
   const filtros = ["Todos", ...categorias].map((cat,i) => `<button type="button" class="filter-btn" aria-pressed="${i===0}" data-filter="${esc(cat)}">${esc(cat)}</button>`).join("");
@@ -231,7 +231,7 @@ function projectPage(p) {
     </figure>
     ${p.resumen ? `<p class="project-lede">${esc(p.resumen)}</p>` : ""}
     ${p.descripcion?.length ? `<div class="project-body">${p.descripcion.map(d=>`<p>${esc(d)}</p>`).join("")}</div>` : ""}
-    ${gal ? `<div class="gallery${p.id === "ppm" ? " gallery-ppm" : ""}">${gal}</div>` : ""}
+    ${gal ? `<div class="gallery${p.id === "ppm" ? " gallery-ppm" : p.id === "corbe" ? " gallery-corbe" : ""}">${gal}</div>` : ""}
     ${adHtml}
     ${planos}
     ${next}

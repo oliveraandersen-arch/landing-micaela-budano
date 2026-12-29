@@ -588,3 +588,11 @@ html { scroll-padding-top: 76px; }
 @media (min-width: 1050px) {
   .home-page .hero { grid-template-columns: minmax(0, 33fr) minmax(0, 67fr); gap: clamp(24px, 2.1vw, 36px); }
 }
+
+/* Corbe: vistas exteriores en pares, estar principal a toda anchura, cocina y dormitorio juntos. */
+.project-page .gallery-corbe { grid-template-columns: 1fr; gap: 24px; }
+.project-page .gallery-corbe figure:first-child { grid-column: auto; }
+@media (min-width: 760px) {
+  .project-page .gallery-corbe { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .project-page .gallery-corbe figure:nth-child(5) { grid-column: 1 / -1; }
+}
