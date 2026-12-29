@@ -18,37 +18,16 @@
     });
   });
 
-  // Vista previa al pasar el mouse por los proyectos.
-  var indice = document.getElementById("indice-proyectos");
-  var preview = document.getElementById("cursor-preview");
-  if (indice && preview && finePointer && !reduce) {
-    var previewImg = preview.querySelector("img");
-    var caption = preview.querySelector(".cp-cap");
-    var tx = 0, ty = 0, cx = 0, cy = 0, raf = null;
-    var tick = function () {
-      cx += (tx - cx) * 0.18;
-      cy += (ty - cy) * 0.18;
-      preview.style.transform = "translate3d(" + cx + "px," + cy + "px,0)";
-      raf = (Math.abs(tx - cx) + Math.abs(ty - cy) > 0.5) ? requestAnimationFrame(tick) : null;
-    };
-    indice.addEventListener("pointermove", function (e) {
-      tx = e.clientX + 24; ty = e.clientY - 120;
-      if (!raf) raf = requestAnimationFrame(tick);
+  // Filtros de la galería (los proyectos se muestran aun sin JavaScript).
+  var filters = Array.from(document.querySelectorAll("[data-filter]"));
+  var cards = Array.from(document.querySelectorAll("[data-categories]"));
+  filters.forEach(function (button) {
+    button.addEventListener("click", function () {
+      var cat = button.getAttribute("data-filter");
+      filters.forEach(function (b) { b.setAttribute("aria-pressed", String(b === button)); });
+      cards.forEach(function (card) { card.hidden = cat !== "Todos" && !card.getAttribute("data-categories").split("|").includes(cat); });
     });
-    indice.addEventListener("pointerover", function (e) {
-      var row = e.target.closest(".index-row");
-      if (!row) return;
-      previewImg.src = row.getAttribute("data-thumb");
-      caption.textContent = row.getAttribute("data-caption");
-      preview.classList.add("is-on");
-    });
-    indice.addEventListener("pointerout", function (e) {
-      if (!e.target.closest(".index-row")) return;
-      preview.classList.remove("is-on");
-    });
-  } else if (preview) {
-    preview.remove();
-  }
+  });
 
   // Cabecera con fondo al hacer scroll
   var header = document.querySelector("[data-header]");
@@ -86,3 +65,4 @@
     });
   }
 })();
+

@@ -9,14 +9,53 @@ window.SITIO = {
   "estudio": null,
   "hero": {
     "nombre": "Micaela Budano",
-    "rol": "Arquitecta · Proyectos, interiorismo y visualización 3D",
-    "bajada": "Arquitecta con experiencia en desarrollo integral de proyectos, legajos técnicos, cómputos y seguimiento de obra, y en visualización 3D.",
-    "foto": "assets/img/equipo/micaela.jpg"
+    "rol": "Arquitectura · Interiorismo · Paisajismo",
+    "bajada": "Diseño y desarrollo de espacios que integran sensibilidad estética, funcionalidad y resolución técnica.",
+    "foto": "assets/img/ft/portada.jpg",
+    "pie": "Proyecto vivienda unifamiliar FT – El Terrón"
   },
   "proyectos": [
+{
+  "id": "ppm",
+  "categorias": [
+    "Paisajismo",
+    "Visualización 3D"
+  ],
+  "titulo": "Proyecto PPM – EDISUR",
+  "subtitulo": "Complejo Montevero · El paisaje como primera experiencia del habitar",
+  "tipo": "Proyecto de paisajismo y visualización 3D",
+  "anio": 2026,
+  "publicado": true,
+  "thumb": "assets/img/ppm/01.jpg",
+  "thumbAlt": "Render del acceso al Complejo Montevero con gramíneas, flores y vegetación naturalista",
+  "resumen": "En el Complejo Montevero, el paisaje se plantea como una experiencia de inmersión que acompaña el recorrido cotidiano hacia el hogar: desde el ingreso hasta la piscina, el fogonero y los patios privados.",
+  "descripcion": [
+    "La propuesta se basa en un lenguaje naturalista y resiliente, con una composición en estratos. Las gramíneas de bajo mantenimiento aportan textura, luz y movimiento; una paleta de tonos desaturados y bordós suma interés estacional.",
+    "Las pendientes se resuelven con especies de raíces densas y canteros orgánicos que acompañan las curvas de nivel. La iluminación rasante destaca los muros y la vegetación por la noche, con el objetivo de favorecer la seguridad visual sin generar molestias en las viviendas.",
+    "El diseño busca crear un paisaje vivo, dinámico y de interés durante todo el año, vinculado al confort y a la experiencia cotidiana de quienes lo habitan."
+  ],
+  "galeriaEtiqueta": "Visualizaciones 3D del proyecto",
+  "galeria": [
+    {
+      "src": "assets/img/ppm/02.jpg",
+      "alt": "Render de canteros naturalistas con gramíneas y arbustos junto al acceso residencial"
+    },
+    {
+      "src": "assets/img/ppm/03.jpg",
+      "alt": "Render del jardín en pendiente y sus estratos de vegetación, con luz de atardecer"
+    },
+    {
+      "src": "assets/img/ppm/04.jpg",
+      "alt": "Render del recorrido peatonal al hall, acompañado por canteros y vegetación"
+    }
+  ],
+  "antesDespues": null,
+  "planos": []
+},
 
     {
       "id": "cb",
+      "categorias": ["Interiorismo", "Arquitectura", "Visualización 3D"],
       "titulo": "Remodelación casa Cuesta Blanca",
       "subtitulo": "Remodelación con piso de porcelanato claro, galería ampliada y cocina conectada al comedor",
       "tipo": "Remodelación de vivienda · render 3D",
@@ -62,6 +101,7 @@ window.SITIO = {
     },
     {
       "id": "cj",
+      "categorias": ["Interiorismo", "Arquitectura"],
       "titulo": "Remodelación en Jockey Club",
       "subtitulo": "Remodelación de vivienda con fachada de piedra, living y dormitorios en madera",
       "tipo": "Remodelación e interiorismo de vivienda",
@@ -165,6 +205,7 @@ window.SITIO = {
     },
     {
       "id": "aj",
+      "categorias": ["Arquitectura"],
       "titulo": "Casa de piedra en la sierra",
       "subtitulo": "Vivienda con muro de piedra, escalera de madera y vistas a la sierra",
       "tipo": "Arquitectura residencial",
@@ -204,6 +245,7 @@ window.SITIO = {
     },
     {
       "id": "fm",
+      "categorias": ["Arquitectura"],
       "titulo": "Casa con ventanal plegable en la sierra",
       "subtitulo": "Vivienda con cocina de ventanal plegable y vistas a las sierras",
       "tipo": "Arquitectura residencial",
@@ -243,6 +285,7 @@ window.SITIO = {
     },
     {
       "id": "ft",
+      "categorias": ["Arquitectura", "Interiorismo"],
       "titulo": "Casa de doble altura en El Terrón",
       "subtitulo": "Vivienda con living de doble altura, chimenea y comedor con vinoteca",
       "tipo": "Arquitectura residencial",
@@ -270,6 +313,7 @@ window.SITIO = {
     },
     {
       "id": "rie",
+      "categorias": ["Arquitectura"],
       "titulo": "Consultorios RIE",
       "subtitulo": "Consultorios con recepción de madera y sala de espera minimalista",
       "tipo": "Arquitectura para salud",
@@ -297,6 +341,7 @@ window.SITIO = {
     },
     {
       "id": "scm",
+      "categorias": ["Interiorismo", "Visualización 3D"],
       "titulo": "Mini Market San Carlos",
       "subtitulo": "Interiorismo de un mini market en Córdoba: góndolas, sectores de bebidas, vinos y lácteos",
       "tipo": "Interiorismo comercial · render 3D",
@@ -326,16 +371,18 @@ window.SITIO = {
   "colaboraciones": [],
   // Qué hago (del CV). Lista corta, sin lenguaje de venta.
   queHago: [
-    "Remodelaciones",
     "Interiorismo residencial y comercial",
+    "Paisajismo",
+    "Proyectos de arquitectura y remodelaciones",
     "Visualización 3D",
-    "Documentación técnica y legajos",
-    "Seguimiento de obra"
+    "Documentación técnica y legajos"
   ],
-  interes: "Interés: diseño de espacios exteriores y paisajismo.",
+  interes: "",
 
   "perfil": {
-    "bio": "Arquitecta con experiencia en desarrollo integral de proyectos, legajos técnicos, cómputos y comparativa de presupuestos. Trayectoria en estudio propio y en empresa constructora, con foco en documentación técnica precisa que garantiza la viabilidad constructiva de cada proyecto.",
+    "bio": "Soy arquitecta graduada en la Universidad Nacional de Córdoba, con experiencia en el desarrollo integral de proyectos de arquitectura, interiorismo, paisajismo y visualización 3D. Mi enfoque combina la sensibilidad por el diseño con la resolución funcional y técnica de los proyectos, desde su conceptualización hasta la documentación ejecutiva.",
+    "bio2": "Mi trayectoria en distintos estudios y en el desarrollo de proyectos propios me ha permitido consolidar habilidades de gestión, autonomía, coordinación y trabajo colaborativo. Me interesa integrarme a equipos de diseño y aportar mi experiencia en una colaboración estable, preferentemente de jornada parcial o remota.",
+    "foto": "assets/img/equipo/micaela.jpg",
     "trayectoria": [
       {
         "cargo": "Co-fundadora y arquitecta proyectista",
@@ -383,3 +430,4 @@ window.SITIO = {
     "ubicacion": "Mendiolaza, Córdoba"
   }
 };
+

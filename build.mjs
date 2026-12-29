@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node
 import vm from "node:vm";
 
 const BASE = "https://micabudano.pages.dev";
-const V = "v=8";
+const V = "v=9";
 const ctx = { window: {} };
 vm.runInNewContext(readFileSync("js/projects.js", "utf8"), ctx);
 const S = ctx.window.SITIO;
@@ -49,8 +49,8 @@ function header(prefix) {
 <header class="site-header" data-header>
   <a class="wordmark" href="${prefix}index.html" aria-label="Micaela Budano, inicio">Micaela Budano</a>
   <nav class="site-nav" aria-label="Principal">
-    <a href="${prefix}index.html#trayectoria">Trayectoria</a>
     <a href="${prefix}index.html#proyectos">Proyectos</a>
+    <a href="${prefix}index.html#trayectoria">Sobre mí</a>
     <a href="${prefix}index.html#contacto" class="nav-cta">Contacto</a>
   </nav>
 </header>
@@ -93,12 +93,17 @@ function indexPage() {
       </li>`).join("");
   const formacion = perfil.formacion.map((f) => `<li>${esc(f)}</li>`).join("");
   const queHago = S.queHago.map((q) => `<li>${esc(q)}</li>`).join("");
-  const filas = pub.map((p) => `
-      <li class="reveal" data-reveal>
-        <a class="index-row" href="proyectos/${esc(p.id)}.html" data-thumb="${esc(p.thumb)}" data-caption="${esc(p.titulo + " · " + p.lugar)}">
-          <span class="index-title">${esc(p.titulo)}</span>
-          <span class="index-sub">${esc(p.subtitulo)}</span>
-          <span class="index-meta">${esc(meta([p.tipo, p.lugar, p.anio]))}</span>
+  const orden = ["cj","ppm","ft","scm","fm","cb","aj","rie"];
+  const seleccion = [...pub].sort((a,b) => (orden.indexOf(a.id) === -1 ? 99 : orden.indexOf(a.id)) - (orden.indexOf(b.id) === -1 ? 99 : orden.indexOf(b.id)));
+  const categorias = ["Interiorismo","Paisajismo","Arquitectura","Visualización 3D"].filter(cat => pub.some(p => (p.categorias || []).includes(cat)));
+  const filtros = ["Todos", ...categorias].map((cat,i) => `<button type="button" class="filter-btn" aria-pressed="${i===0}" data-filter="${esc(cat)}">${esc(cat)}</button>`).join("");
+  const filas = seleccion.map((p) => `
+      <li class="project-card" data-categories="${esc((p.categorias || []).join("|"))}">
+        <a href="proyectos/${esc(p.id)}.html">
+          <div class="card-image"><img src="${esc(p.thumb)}" alt="${esc(p.thumbAlt || p.subtitulo)}" loading="lazy"></div>
+          <p class="card-category">${esc(meta([p.tipo,p.anio]))}</p>
+          <h3>${esc(p.titulo)}</h3>
+          ${p.lugar ? `<p class="card-location">${esc(p.lugar)}</p>` : ""}
         </a>
       </li>`).join("");
   const conjunto = colab.length
@@ -107,65 +112,56 @@ function indexPage() {
 
   return head({
     title: "Micaela Budano · Arquitecta en Córdoba",
-    desc: "Micaela Budano, arquitecta en Córdoba. Trayectoria, proyectos, remodelaciones, interiorismo y visualización 3D.",
+    desc: "Micaela Budano, arquitecta en Córdoba. Interiorismo, paisajismo, arquitectura y visualización 3D. Portfolio profesional.",
     url: `${BASE}/`,
     image: `${BASE}/assets/og.jpg`,
     prefix: "",
+    bodyClass: "home-page",
   }) + header("") + `
 <main id="contenido">
 
   <section class="hero" aria-labelledby="hero-titulo">
     <div class="hero-copy">
-      <p class="hero-rol reveal" data-reveal>${esc(h.rol)}</p>
-      <h1 id="hero-titulo" class="hero-title"><span class="line"><span>${esc(h.nombre)}</span></span></h1>
-      <p class="hero-bajada reveal" data-reveal>${esc(h.bajada)}</p>
-      <a class="btn btn-magnetic reveal" data-reveal href="#proyectos"><span>Ver proyectos</span></a>
+      <h1 id="hero-titulo" class="hero-title"><span class="line"><span>Micaela</span></span><span class="line"><span>Budano.</span></span></h1>
+      <p class="hero-rol">${esc(h.rol)}</p>
+      <p class="hero-bajada">${esc(h.bajada)}</p>
+      <a class="btn" href="#proyectos"><span>Explorar proyectos</span></a>
     </div>
-    <figure class="hero-media reveal" data-reveal>
-      <img src="${esc(h.foto)}" alt="Micaela Budano, arquitecta" width="421" height="900">
+    <figure class="hero-media">
+      <a href="proyectos/ft.html"><img src="${esc(h.foto)}" alt="Visualización 3D de la terraza de la vivienda unifamiliar FT, en El Terrón" width="1672" height="941" fetchpriority="high"></a>
+      <figcaption>${esc(h.pie)}</figcaption>
     </figure>
   </section>
 
+  <section id="proyectos" class="block selected-projects" aria-labelledby="t-proyectos">
+    <header class="block-head">
+      <h2 id="t-proyectos">Proyectos seleccionados</h2>
+      <div class="project-filters" role="group" aria-label="Filtrar proyectos">${filtros}</div>
+    </header>
+    <ul class="project-grid" id="indice-proyectos">${filas}</ul>
+  </section>
+
   <section id="trayectoria" class="block split" aria-labelledby="t-trayectoria">
-    <div class="split-intro reveal" data-reveal>
-      <h2 id="t-trayectoria" class="h-display">Trayectoria</h2>
+    <div class="split-intro">
+      <h2 id="t-trayectoria" class="h-display">Sobre mí</h2>
+      <img class="profile-photo" src="${esc(perfil.foto)}" alt="Micaela Budano, arquitecta" loading="lazy">
       <p class="lede">${esc(perfil.bio)}</p>
+      <p class="lede">${esc(perfil.bio2)}</p>
       <p class="block-note">${esc(perfil.estudio)}</p>
     </div>
-    <div class="perfil-detalle reveal" data-reveal>
+    <div class="perfil-detalle">
       <h3 class="h-small">Experiencia</h3>
-      <ol class="timeline">${trayectoria}
-      </ol>
+      <ol class="timeline">${trayectoria}</ol>
       <h3 class="h-small">Formación</h3>
       <ul class="plain-list">${formacion}</ul>
-      <p class="tl-lugar">Software: ${esc(perfil.software)}</p>
+      <h3 class="h-small">Áreas de trabajo</h3>
+      <ul class="plain-list">${queHago}</ul>
+      <h3 class="h-small">Software</h3>
+      <p class="tl-lugar">${esc(perfil.software)}</p>
     </div>
   </section>
 
-  <section id="que-hago" class="block" aria-labelledby="t-quehago">
-    <header class="block-head reveal" data-reveal>
-      <h2 id="t-quehago">Qué hago</h2>
-    </header>
-    <ul class="plain-list reveal" data-reveal>${queHago}</ul>
-    <p class="block-note reveal" data-reveal>${esc(S.interes)}</p>
-  </section>
-
-  <section id="proyectos" class="block" aria-labelledby="t-proyectos">
-    <header class="block-head reveal" data-reveal>
-      <h2 id="t-proyectos">Proyectos</h2>
-      <p class="block-note">Obras y proyectos, con su lugar y año.</p>
-    </header>
-    <ul class="project-index" id="indice-proyectos">${filas}
-    </ul>
-    <div class="cursor-preview" id="cursor-preview" aria-hidden="true"><img alt=""><span class="cp-cap"></span></div>
-  </section>
-
-  <section id="proyectos-conjunto" class="block" aria-labelledby="t-conjunto">
-    <header class="block-head reveal" data-reveal>
-      <h2 id="t-conjunto">Proyectos en conjunto</h2>
-    </header>
-    ${conjunto}
-  </section>
+  ${colab.length ? `<section id="proyectos-conjunto" class="block" aria-labelledby="t-conjunto"><header class="block-head"><h2 id="t-conjunto">Proyectos en conjunto</h2></header>${conjunto}</section>` : ""}
 
   <section id="contacto" class="block contact" aria-labelledby="t-contacto">
     <div class="contact-inner reveal" data-reveal>
@@ -214,7 +210,7 @@ function projectPage(p) {
 
   return head({
     title: `${p.titulo} · Micaela Budano`,
-    desc: `${p.titulo}, ${p.tipo.toLowerCase()} en ${p.lugar} (${p.anio}). Proyecto de Micaela Budano.`,
+    desc: `${p.titulo} · ${meta([p.tipo,p.lugar,p.anio])}. Portfolio de Micaela Budano.`,
     url,
     image: `${BASE}/${p.thumb}`,
     prefix: "../",
@@ -228,14 +224,16 @@ function projectPage(p) {
       <p class="project-sub">${esc(p.subtitulo)}</p>
     </header>
     <dl class="project-facts">
-      <div><dt>Año</dt><dd>${esc(p.anio)}</dd></div>
-      <div><dt>Lugar</dt><dd>${esc(p.lugar)}</dd></div>
+      ${p.anio ? `<div><dt>Año</dt><dd>${esc(p.anio)}</dd></div>` : ""}
+      ${p.lugar ? `<div><dt>Lugar</dt><dd>${esc(p.lugar)}</dd></div>` : ""}
     </dl>
     <figure class="project-hero">
-      <img id="hero-proyecto" src="../${esc(p.thumb)}" alt="${esc(p.titulo + ", " + p.subtitulo)}">
+      <img id="hero-proyecto" src="../${esc(p.thumb)}" alt="${esc(p.thumbAlt || p.titulo + ", " + p.subtitulo)}">
+      ${p.galeriaEtiqueta ? `<figcaption>${esc(p.galeriaEtiqueta)}</figcaption>` : ""}
     </figure>
     ${p.resumen ? `<p class="project-lede">${esc(p.resumen)}</p>` : ""}
-    ${gal ? `<div class="gallery">${gal}</div>` : ""}
+    ${p.descripcion?.length ? `<div class="project-body">${p.descripcion.map(d=>`<p>${esc(d)}</p>`).join("")}</div>` : ""}
+    ${gal ? `<div class="gallery${p.id === "ppm" ? " gallery-ppm" : ""}">${gal}</div>` : ""}
     ${adHtml}
     ${planos}
     ${next}
@@ -252,3 +250,4 @@ for (const p of pub) writeFileSync(`proyectos/${p.id}.html`, projectPage(p));
 // proyecto.html viejo: redirección para enlaces anteriores
 writeFileSync("proyecto.html", `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=index.html#proyectos"><link rel="canonical" href="${BASE}/"><title>Proyectos · Micaela Budano</title></head><body><a href="index.html#proyectos">Ver proyectos</a></body></html>\n`);
 console.log("OK: index.html +", pub.length, "proyectos");
+
