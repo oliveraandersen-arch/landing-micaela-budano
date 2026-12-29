@@ -10,7 +10,7 @@ window.SITIO = {
   "hero": {
     "nombre": "Micaela Budano",
     "rol": "Arquitectura · Interiorismo · Paisajismo",
-    "bajada": "Diseño y desarrollo de espacios que integran sensibilidad estética, funcionalidad y resolución técnica.",
+    "bajada": "Me apasiona diseñar y transformar espacios, buscando un equilibrio entre estética, funcionalidad y resolución técnica.",
     "foto": "assets/img/ft/portada.jpg",
     "pie": null
   },
