@@ -25,7 +25,7 @@ window.SITIO = {
   "titulo": "Corbe – EDISUR",
   "subtitulo": "Visualización 3D de un conjunto residencial, sus espacios exteriores e interiores",
   "tipo": "Visualización 3D",
-  "lugar": "Córdoba, Argentina",
+  "lugar": "Cba., Arg.",
   "anio": 2026,
   "publicado": true,
   "thumb": "assets/img/corbe/portada.webp",
@@ -78,7 +78,7 @@ window.SITIO = {
   "titulo": "Serranas – EDISUR",
   "subtitulo": "Visualización arquitectónica de un conjunto residencial y sus espacios comunes",
   "tipo": "Visualización 3D",
-  "lugar": "Córdoba, Argentina",
+  "lugar": "Cba., Arg.",
   "anio": 2025,
   "publicado": true,
   "thumb": "assets/img/serranas/portada.webp",
@@ -122,7 +122,7 @@ window.SITIO = {
   "titulo": "Seven Bricks – Estudio Seven",
   "subtitulo": "Visualización arquitectónica y comunicación gráfica de un desarrollo residencial",
   "tipo": "Visualización 3D · Brochure comercial",
-  "lugar": "Parque Rodó, Montevideo, Uruguay",
+  "lugar": "Parque Rodó, Montevideo, Uru.",
   "anio": 2026,
   "publicado": true,
   "thumb": "assets/img/bricks/portada.webp",
@@ -194,7 +194,7 @@ window.SITIO = {
   "titulo": "Corbe – EDISUR",
   "subtitulo": "El paisaje como primera experiencia del habitar",
   "tipo": "Paisajismo · Visualización 3D",
-  "lugar": "Córdoba, Argentina",
+  "lugar": "Cba., Arg.",
   "anio": 2026,
   "publicado": true,
   "thumb": "assets/img/ppm/01.jpg",
@@ -230,7 +230,7 @@ window.SITIO = {
       "titulo": "Vivienda CB",
       "subtitulo": "Remodelación con piso de porcelanato claro, galería ampliada y cocina conectada al comedor",
       "tipo": "Remodelación residencial · Interiorismo",
-      "lugar": "Cuesta Blanca, Córdoba, Argentina",
+      "lugar": "Mendiolaza, Cba., Arg.",
       "anio": 2025,
       "publicado": true,
       "thumb": "assets/img/cb/thumb.jpg",
@@ -238,32 +238,32 @@ window.SITIO = {
       "galeria": [
         {
           "src": "assets/img/cb/01.jpg",
-          "alt": "Living con techo de madera y muro de piedra, render de la remodelación Cuesta Blanca"
+          "alt": "Living con techo de madera y muro de piedra, render de la remodelación de Vivienda CB"
         },
         {
           "src": "assets/img/cb/02.jpg",
-          "alt": "Living con sofás verdes y ventanales, render de la remodelación Cuesta Blanca"
+          "alt": "Living con sofás verdes y ventanales, render de la remodelación de Vivienda CB"
         },
         {
           "src": "assets/img/cb/03.jpg",
-          "alt": "Comedor con mesa de madera y vista a la cocina, render de la remodelación Cuesta Blanca"
+          "alt": "Comedor con mesa de madera y vista a la cocina, render de la remodelación de Vivienda CB"
         },
         {
           "src": "assets/img/cb/04.jpg",
-          "alt": "Barra de cocina con banquetas y vista al patio, render de la remodelación Cuesta Blanca"
+          "alt": "Barra de cocina con banquetas y vista al patio, render de la remodelación de Vivienda CB"
         },
         {
           "src": "assets/img/cb/05.jpg",
-          "alt": "Casa con pileta y fogón de piedra, render de la remodelación Cuesta Blanca"
+          "alt": "Casa con pileta y fogón de piedra, render de la remodelación de Vivienda CB"
         },
         
         {
           "src": "assets/img/cb/07.jpg",
-          "alt": "Galería con mesa de madera y techo de listones, render de la remodelación Cuesta Blanca"
+          "alt": "Galería con mesa de madera y techo de listones, render de la remodelación de Vivienda CB"
         },
         {
           "src": "assets/img/cb/08.jpg",
-          "alt": "Fachada de piedra y patio con adoquines, render de la remodelación Cuesta Blanca"
+          "alt": "Fachada de piedra y patio con adoquines, render de la remodelación de Vivienda CB"
         },
         
       ],
@@ -276,7 +276,7 @@ window.SITIO = {
       "titulo": "Vivienda JC",
       "subtitulo": "Remodelación de vivienda con fachada de piedra, living y dormitorios en madera",
       "tipo": "Remodelación residencial · Interiorismo",
-      "lugar": "Barrio Jockey Club, Córdoba, Argentina",
+      "lugar": "Barrio Jockey Club, Cba., Arg.",
       "anio": 2025,
       "publicado": true,
       "thumb": "assets/img/cj/thumb.jpg",
@@ -380,7 +380,7 @@ window.SITIO = {
       "titulo": "Vivienda AJ",
       "subtitulo": "Vivienda con muro de piedra, escalera de madera y vistas a la sierra",
       "tipo": "Arquitectura residencial · Interiorismo",
-      "lugar": "Mendiolaza, Córdoba, Argentina",
+      "lugar": "Cuesta Blanca, Cba., Arg.",
       "anio": 2023,
       "publicado": true,
       "thumb": "assets/img/aj/thumb.jpg",
@@ -416,11 +416,11 @@ window.SITIO = {
     },
     {
       "id": "fm",
-      "categorias": ["Arquitectura"],
+      "categorias": ["Arquitectura", "Interiorismo"],
       "titulo": "Casa FM",
       "subtitulo": "Vivienda con cocina de ventanal plegable y vistas a las sierras",
       "tipo": "Arquitectura residencial",
-      "lugar": "Mendiolaza, Córdoba, Argentina",
+      "lugar": "Mendiolaza, Cba., Arg.",
       "anio": 2025,
       "publicado": true,
       "thumb": "assets/img/fm/thumb.jpg",
@@ -460,7 +460,7 @@ window.SITIO = {
       "titulo": "Casa FT",
       "subtitulo": "Vivienda con living de doble altura, chimenea y comedor con vinoteca",
       "tipo": "Arquitectura residencial",
-      "lugar": "El Terrón, Mendiolaza, Córdoba, Argentina",
+      "lugar": "El Terrón, Mendiolaza, Cba., Arg.",
       "anio": 2024,
       "publicado": true,
       "thumb": "assets/img/ft/thumb.jpg",
@@ -484,11 +484,11 @@ window.SITIO = {
     },
     {
       "id": "rie",
-      "categorias": ["Arquitectura"],
+      "categorias": ["Arquitectura", "Interiorismo"],
       "titulo": "Consultorios RIE",
       "subtitulo": "Consultorios con recepción de madera y sala de espera minimalista",
       "tipo": "Arquitectura para la salud",
-      "lugar": "Villa María, Córdoba, Argentina",
+      "lugar": "Villa María, Cba., Arg.",
       "anio": 2024,
       "publicado": true,
       "thumb": "assets/img/rie/thumb.jpg",
@@ -516,7 +516,7 @@ window.SITIO = {
       "titulo": "Mini Market San Carlos",
       "subtitulo": "Interiorismo de un mini market en Córdoba: góndolas, sectores de bebidas, vinos y lácteos",
       "tipo": "Interiorismo comercial",
-      "lugar": "Córdoba, Argentina",
+      "lugar": "Cba., Arg.",
       "anio": 2025,
       "publicado": true,
       "thumb": "assets/img/scm/thumb.jpg",
@@ -604,6 +604,7 @@ window.SITIO = {
     "ubicacion": "Mendiolaza, Córdoba"
   }
 };
+
 
 
 
