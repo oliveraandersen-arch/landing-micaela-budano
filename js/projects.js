@@ -112,6 +112,77 @@ window.SITIO = {
 },
 
 {
+  "id": "bricks",
+  "categorias": [
+    "Visualización 3D"
+  ],
+  "titulo": "Seven Bricks – Estudio Seven",
+  "subtitulo": "Visualización arquitectónica y comunicación gráfica de un desarrollo residencial",
+  "tipo": "Visualización 3D · Brochure comercial",
+  "lugar": "Parque Rodó, Montevideo, Uruguay",
+  "anio": 2026,
+  "publicado": true,
+  "thumb": "assets/img/bricks/portada.webp",
+  "thumbAlt": "Render de la fachada de ladrillo y bloques de vidrio de Seven Bricks al atardecer",
+  "resumen": "Desarrollo de visualizaciones 3D y del brochure comercial de Seven Bricks, un proyecto residencial de Estudio Seven en Parque Rodó, Montevideo.",
+  "descripcion": [
+    "El trabajo estuvo enfocado en comunicar la identidad del proyecto a través de la materialidad del ladrillo, la luz y las atmósferas de sus espacios interiores y comunes.",
+    "La presentación integra renders, una propuesta gráfica y plantas ilustradas de las tipologías para facilitar la comprensión de los espacios."
+  ],
+  "galeriaEtiqueta": "Visualización 3D del proyecto",
+  "galeria": [
+    {
+      "src": "assets/img/bricks/fachada-diurna.webp",
+      "alt": "Fachada de ladrillo de Seven Bricks en su contexto urbano, durante el día"
+    },
+    {
+      "src": "assets/img/bricks/patio-central.webp",
+      "alt": "Vista del patio central y las circulaciones abiertas de los departamentos"
+    },
+    {
+      "src": "assets/img/bricks/patio-nocturno.webp",
+      "alt": "Galería interior con vegetación e iluminación cálida"
+    },
+    {
+      "src": "assets/img/bricks/terraza-parrillero.webp",
+      "alt": "Terraza común con parrillero y mobiliario exterior"
+    },
+    {
+      "src": "assets/img/bricks/estar.webp",
+      "alt": "Visualización del estar con mobiliario y materiales en tonos neutros"
+    },
+    {
+      "src": "assets/img/bricks/dormitorio.webp",
+      "alt": "Visualización interior del dormitorio con luz natural"
+    },
+    {
+      "src": "assets/img/bricks/cocina-comedor.webp",
+      "alt": "Visualización de la cocina y el comedor"
+    }
+  ],
+  "antesDespues": null,
+  "planosEtiqueta": "Brochure comercial y tipologías",
+  "planos": [
+    {
+      "src": "assets/img/bricks/brochure-portada.webp",
+      "alt": "Diseño de portada del brochure de Seven Bricks"
+    },
+    {
+      "src": "assets/img/bricks/brochure-materialidad.webp",
+      "alt": "Lámina de materialidad y concepto del brochure"
+    },
+    {
+      "src": "assets/img/bricks/tipologia-ss01.webp",
+      "alt": "Lámina de la tipología SS01 con planta ilustrada"
+    },
+    {
+      "src": "assets/img/bricks/tipologia-pb05-pb105.webp",
+      "alt": "Lámina de las tipologías PB05 y PB105 con planta ilustrada"
+    }
+  ]
+},
+
+{
   "id": "ppm",
   "categorias": [
     "Paisajismo",
@@ -529,5 +600,6 @@ window.SITIO = {
     "ubicacion": "Mendiolaza, Córdoba"
   }
 };
+
 
 
