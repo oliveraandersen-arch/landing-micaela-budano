@@ -219,7 +219,6 @@ function projectPage(p) {
     <header class="project-head">
       <p class="project-kicker">${esc(p.tipo)}</p>
       <h1 class="project-title">${esc(p.titulo)}</h1>
-      <p class="project-sub">${esc(p.subtitulo)}</p>
     </header>
     <dl class="project-facts">
       ${p.anio ? `<div><dt>Año</dt><dd>${esc(p.anio)}</dd></div>` : ""}
