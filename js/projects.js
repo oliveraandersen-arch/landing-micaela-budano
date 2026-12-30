@@ -455,7 +455,7 @@ window.SITIO = {
       "planosEtiqueta": "Planos",
       "planos": [
         {
-          "src": "assets/img/fm/planta-general.svg",
+          "src": "assets/img/fm/planta-general.svg?v=2",
           "alt": "Planta general de Casa FM, con orientación de norte, sur, este y oeste"
         }
       ]
