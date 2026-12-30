@@ -70,6 +70,48 @@ window.SITIO = {
 },
 
 {
+  "id": "serranas",
+  "categorias": [
+    "Visualización 3D"
+  ],
+  "titulo": "Serranas – EDISUR",
+  "subtitulo": "Visualización arquitectónica de un conjunto residencial y sus espacios comunes",
+  "tipo": "Visualización 3D",
+  "publicado": true,
+  "thumb": "assets/img/serranas/portada.webp",
+  "thumbAlt": "Vista aérea de las torres Serranas, sus jardines y el entorno urbano al atardecer",
+  "resumen": "Desarrollo de visualizaciones 3D para Grupo Edisur, con el objetivo de comunicar el conjunto residencial Serranas a través de una estética otoñal que transmitiera calidez y cercanía.",
+  "descripcion": [
+    "Trabajé una paleta de tonos tierra, marrones y rojizos, acompañada por la iluminación y el paisaje, para reforzar la atmósfera acogedora tanto en las vistas exteriores como en los espacios interiores."
+  ],
+  "galeriaEtiqueta": "Visualización 3D del conjunto residencial",
+  "galeria": [
+    {
+      "src": "assets/img/serranas/fachada.webp",
+      "alt": "Perspectiva peatonal de las dos torres y el acceso principal del conjunto"
+    },
+    {
+      "src": "assets/img/serranas/recorrido.webp",
+      "alt": "Recorrido peatonal entre las torres con vegetación de tonos otoñales"
+    },
+    {
+      "src": "assets/img/serranas/amenities-exterior.webp",
+      "alt": "Vista exterior del espacio de usos comunes junto a la piscina al atardecer"
+    },
+    {
+      "src": "assets/img/serranas/amenities-interior.webp",
+      "alt": "Visualización del espacio de usos comunes con barra, comedor y conexión con el jardín"
+    },
+    {
+      "src": "assets/img/serranas/cocina.webp",
+      "alt": "Visualización de la cocina de una vivienda con luz cálida y materiales naturales"
+    }
+  ],
+  "antesDespues": null,
+  "planos": []
+},
+
+{
   "id": "ppm",
   "categorias": [
     "Paisajismo",
@@ -487,4 +529,5 @@ window.SITIO = {
     "ubicacion": "Mendiolaza, Córdoba"
   }
 };
+
 

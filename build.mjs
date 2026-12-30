@@ -93,7 +93,7 @@ function indexPage() {
       </li>`).join("");
   const formacion = perfil.formacion.map((f) => `<li>${esc(f)}</li>`).join("");
   const queHago = S.queHago.map((q) => `<li>${esc(q)}</li>`).join("");
-  const orden = ["cj","ppm","ft","corbe","scm","fm","cb","aj","rie"];
+  const orden = ["cj","ppm","ft","corbe","serranas","scm","fm","cb","aj","rie"];
   const seleccion = [...pub].sort((a,b) => (orden.indexOf(a.id) === -1 ? 99 : orden.indexOf(a.id)) - (orden.indexOf(b.id) === -1 ? 99 : orden.indexOf(b.id)));
   const categorias = ["Interiorismo","Paisajismo","Arquitectura","Visualización 3D"].filter(cat => pub.some(p => (p.categorias || []).includes(cat)));
   const filtros = ["Todos", ...categorias].map((cat,i) => `<button type="button" class="filter-btn" aria-pressed="${i===0}" data-filter="${esc(cat)}">${esc(cat)}</button>`).join("");
@@ -248,4 +248,5 @@ for (const p of pub) writeFileSync(`proyectos/${p.id}.html`, projectPage(p));
 // proyecto.html viejo: redirección para enlaces anteriores
 writeFileSync("proyecto.html", `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=index.html#proyectos"><link rel="canonical" href="${BASE}/"><title>Proyectos · Micaela Budano</title></head><body><a href="index.html#proyectos">Ver proyectos</a></body></html>\n`);
 console.log("OK: index.html +", pub.length, "proyectos");
+
 
